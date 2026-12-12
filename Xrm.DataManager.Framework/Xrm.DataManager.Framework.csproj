@@ -37,6 +37,7 @@
     <!-- Security fixes : Dataverse.Client depends on System.ServiceModel 8.1.2 which references vulnerable versions -->
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
     <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.14" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
